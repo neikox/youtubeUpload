@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Twitch YouTube Uploader is a personal tool for automatically uploading OBS recordings to YouTube.">
+    <title>Twitch YouTube Uploader</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #10131b;
+            color: #e9edf5;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 75px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #171d2b, #29204a);
+        }
+
+        header h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #bdc5d8;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 0 22px;
+        }
+
+        section {
+            margin-bottom: 38px;
+        }
+
+        h2 {
+            color: #a99aff;
+            margin-bottom: 12px;
+        }
+
+        a {
+            color: #b6a8ff;
+        }
+
+        .card {
+            background: #1a2030;
+            border: 1px solid #30394c;
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 1px solid #30394c;
+            color: #929bb0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Twitch YouTube Uploader</h1>
+    <p>
+        A personal automation tool that uploads locally recorded
+        Twitch streams from OBS to YouTube.
+    </p>
+</header>
+
+<main>
+
+    <section>
+        <h2>About the application</h2>
+        <div class="card">
+            <p>
+                Twitch YouTube Uploader is a personal desktop application
+                developed to automate the upload of locally recorded
+                livestreams to the user's YouTube channel.
+            </p>
+            <p>
+                The application works alongside OBS Studio. Recordings
+                are saved locally and uploaded to YouTube after the
+                recording has finished.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>How it works</h2>
+        <div class="card">
+            <ol>
+                <li>OBS Studio records the livestream locally.</li>
+                <li>The application detects completed recordings.</li>
+                <li>The video is uploaded through the YouTube Data API.</li>
+                <li>Uploaded videos are configured as private.</li>
+                <li>A local record prevents duplicate uploads.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section>
+        <h2>Data and permissions</h2>
+        <div class="card">
+            <p>
+                The application uses Google OAuth 2.0 to authorize
+                uploads to the user's YouTube channel.
+            </p>
+            <p>
+                It requests the following permission:
+            </p>
+            <p>
+                <code>https://www.googleapis.com/auth/youtube.upload</code>
+            </p>
+            <p>
+                OAuth credentials and upload records are stored locally
+                on the user's computer. The application does not operate
+                a backend server or collect personal information for
+                the developer.
+            </p>
+            <p>
+                Video files are transmitted to YouTube as part of the
+                upload process.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Developer</h2>
+        <div class="card">
+            <p>
+                Developed as a personal software project for private use.
+            </p>
+            <p>
+                This application is not affiliated with or endorsed by
+                Twitch or Google.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Privacy</h2>
+        <p>
+            Read our
+            <a href="privacy.html">Privacy Policy</a>
+            to learn how the application handles data.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    Twitch YouTube Uploader · Personal project
+</footer>
+
+</body>
+</html>
